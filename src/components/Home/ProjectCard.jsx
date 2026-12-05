@@ -1,5 +1,4 @@
 import { useLayoutEffect, useRef } from "react";
-import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { finePointer, gsap, reducedMotion } from "@/lib/motion";
 import { Image } from "@/components/ui/image";
@@ -105,9 +104,11 @@ export default function ProjectCard({ project, index = 0 }) {
 
   return (
     <article ref={cardRef} className={`group ${layout[index % layout.length]}`}>
-      <Link
-        to={`/work/${project.slug}`}
-        aria-label={`View ${project.title} concept project`}
+      <a
+        href={project.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={project.linkLabel || `View ${project.title} on Behance (opens in a new tab)`}
         data-cursor="view"
         className="block"
       >
@@ -141,7 +142,7 @@ export default function ProjectCard({ project, index = 0 }) {
           <div>
             <h3 className="text-2xl font-normal tracking-[-0.01em]">{project.title}</h3>
             <p className="mt-1 text-base text-muted-foreground">
-              {project.industry} · {project.type}
+              Behance project
             </p>
           </div>
           <ul className="flex flex-wrap justify-end gap-2 pt-1">
@@ -155,7 +156,7 @@ export default function ProjectCard({ project, index = 0 }) {
             ))}
           </ul>
         </div>
-      </Link>
+      </a>
     </article>
   );
 }

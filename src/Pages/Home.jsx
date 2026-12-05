@@ -6,6 +6,7 @@ import IdentityWall from "@/components/Home/IdentityWall";
 import ProjectCave from "@/components/ProjectCave";
 import Process from "@/components/Home/Process";
 import ProjectMotion from "@/components/Home/ProjectMotion";
+import ReelShowcase from "@/components/Home/ReelShowcase";
 import SelectedWorks from "@/components/Home/SelectedWorks";
 import Services from "@/components/Home/Services";
 import ScrollHandoff from "@/components/ScrollHandoff";
@@ -20,6 +21,7 @@ export default function Home() {
         <Hero />
         <About />
         <SelectedWorks />
+        <ReelShowcase />
       </StackedSections>
       <IdentityWall />
       <ScrollHandoff className="relative z-10 -mt-[12svh]">

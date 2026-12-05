@@ -1,0 +1,93 @@
+export const reelVideos = [
+  {
+    slug: "ashoka-reel-f1",
+    title: "Ashoka Reel F1",
+    src: "/videos/ashoka-reel-f1.mp4",
+    poster: "/videos/posters/ashoka-reel-f1.webp",
+  },
+  {
+    slug: "ashoka-reel-f2",
+    title: "Ashoka Reel F2",
+    src: "/videos/ashoka-reel-f2.mp4",
+    poster: "/videos/posters/ashoka-reel-f2.webp",
+  },
+  {
+    slug: "bag-reel-draft-3",
+    title: "Bag Reel Draft 3",
+    src: "/videos/bag-reel-draft-3.mp4",
+    poster: "/videos/posters/bag-reel-draft-3.webp",
+  },
+  {
+    slug: "cc-reel-4-f2",
+    title: "CC Reel 4 F2",
+    src: "/videos/cc-reel-4-f2.mp4",
+    poster: "/videos/posters/cc-reel-4-f2.webp",
+  },
+  {
+    slug: "dress-f7",
+    title: "Dress Reel F7",
+    src: "/videos/dress-f7.mp4",
+    poster: "/videos/posters/dress-f7.webp",
+  },
+  {
+    slug: "img-6852-3",
+    title: "IMG 6852",
+    src: "/videos/img-6852-3.mp4",
+    poster: "/videos/posters/img-6852-3.webp",
+  },
+  {
+    slug: "main-sequence-cruise-2",
+    title: "Main Sequence Cruise",
+    src: "/videos/main-sequence-cruise-2.mp4",
+    poster: "/videos/posters/main-sequence-cruise-2.webp",
+  },
+  {
+    slug: "manali-edit",
+    title: "Manali Edit",
+    src: "/videos/manali-edit.mp4",
+    poster: "/videos/posters/manali-edit.webp",
+  },
+  {
+    slug: "october-aman",
+    title: "October Aman",
+    src: "/videos/october-aman.mp4",
+    poster: "/videos/posters/october-aman.webp",
+    fit: "contain",
+  },
+  {
+    slug: "tanya-f2",
+    title: "Tanya Reel F2",
+    src: "/videos/tanya-f2.mp4",
+    poster: "/videos/posters/tanya-f2.webp",
+  },
+  {
+    slug: "tanya-video-1",
+    title: "Tanya Video 1",
+    src: "/videos/tanya-video-1.mp4",
+    poster: "/videos/posters/tanya-video-1.webp",
+  },
+  {
+    slug: "tanya-video-2",
+    title: "Tanya Video 2",
+    src: "/videos/tanya-video-2.mp4",
+    poster: "/videos/posters/tanya-video-2.webp",
+  },
+  {
+    slug: "tanya-video-3",
+    title: "Tanya Video 3",
+    src: "/videos/tanya-video-3.mp4",
+    poster: "/videos/posters/tanya-video-3.webp",
+  },
+  {
+    slug: "v2-manali-reel",
+    title: "Manali Reel V2",
+    src: "/videos/v2-manali-reel.mp4",
+    poster: "/videos/posters/v2-manali-reel.webp",
+  },
+  {
+    slug: "zingbus-reel-v3",
+    title: "Zingbus Reel V3",
+    src: "/videos/zingbus-reel-v3.mp4",
+    poster: "/videos/posters/zingbus-reel-v3.webp",
+  },
+];

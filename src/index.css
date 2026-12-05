@@ -344,6 +344,10 @@ a {
   border-color: hsl(0 0% 100% / 0.2);
 }
 
+.process-tunnel .cave-tunnel-ring {
+  box-shadow: none;
+}
+
 .cave-backdrop {
   position: absolute;
   top: 50%;

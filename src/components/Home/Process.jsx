@@ -73,7 +73,7 @@ export default function Process() {
             autoAlpha: 1,
             y: 0,
             scale: 1,
-            ease: "power3.out",
+            ease: "none",
             duration: 0.28,
           },
           0
@@ -83,7 +83,7 @@ export default function Process() {
           scale: 1.15,
           rotation: 0,
           stagger: 0.035,
-          ease: "power2.out",
+          ease: "none",
           duration: 0.18,
         }, 0)
         .to(rings, {
@@ -105,10 +105,10 @@ export default function Process() {
             card,
             {
               autoAlpha: 0,
-              x: fromLeft ? -120 : 120,
-              y: fromTop ? -70 : 70,
-              scale: 0.74,
-              rotation: fromLeft ? -6 : 6,
+              x: fromLeft ? -48 : 48,
+              y: fromTop ? -32 : 32,
+              scale: 0.96,
+              rotation: 0,
             },
             {
               autoAlpha: 1,
@@ -116,7 +116,7 @@ export default function Process() {
               y: 0,
               scale: 1,
               rotation: 0,
-              ease: "power2.out",
+              ease: "none",
               duration: 0.16,
             },
             start
@@ -125,11 +125,11 @@ export default function Process() {
             card,
             {
               autoAlpha: 0,
-              x: fromLeft ? 150 : -150,
-              y: fromTop ? 150 : -150,
-              scale: 2.4,
-              rotation: fromLeft ? 8 : -8,
-              ease: "power3.in",
+              x: fromLeft ? 80 : -80,
+              y: fromTop ? 48 : -48,
+              scale: 1.02,
+              rotation: 0,
+              ease: "none",
               duration: 0.26,
             },
             0.58 + index * 0.035
@@ -141,24 +141,24 @@ export default function Process() {
           autoAlpha: 0,
           scale: 1.42,
           y: -55,
-          ease: "power3.in",
+          ease: "none",
           duration: 0.28,
         }, 0.68)
         .to(outro, {
           autoAlpha: 1,
           scale: 1,
           y: 0,
-          ease: "power2.out",
+          ease: "none",
           duration: 0.16,
         }, 0.78)
         .to(outro, {
           autoAlpha: 0,
           scale: 2.2,
           y: -45,
-          ease: "power3.in",
+          ease: "none",
           duration: 0.22,
         }, 0.92)
-        .to(rings, { autoAlpha: 0, scale: 5.2, ease: "power3.in", duration: 0.28 }, 0.78);
+        .to(rings, { autoAlpha: 0, scale: 5.2, ease: "none", duration: 0.28 }, 0.78);
     }, scene);
 
     return () => context.revert();
@@ -170,7 +170,7 @@ export default function Process() {
       className="relative isolate flex h-[100svh] min-h-[42rem] items-center justify-center overflow-hidden bg-[#101113] text-background"
       aria-label="Design process"
     >
-      <div ref={ringsRef} className="cave-tunnel" aria-hidden="true">
+      <div ref={ringsRef} className="cave-tunnel process-tunnel" aria-hidden="true">
         <span className="cave-tunnel-ring" />
         <span className="cave-tunnel-ring" />
         <span className="cave-tunnel-ring" />
